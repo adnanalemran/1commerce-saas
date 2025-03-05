@@ -70,7 +70,7 @@
     "micromatch": "^3.0.3"
   },
   "scripts": {
-    "build": "node bundle.js && cp index.js.flow dist/umd/poppper.js.flow",
+    "build": "node init && node bundle.js && cp index.js.flow dist/umd/poppper.js.flow",
     "coverage": "COVERAGE=true yarn test",
     "lint": "eslint .",
     "postpublish": "nuget-publish && ./bower-publish.sh",
